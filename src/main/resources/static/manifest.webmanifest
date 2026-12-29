@@ -1,0 +1,16 @@
+{
+  "name": "O-Notes",
+  "short_name": "O-Notes",
+  "description": "Private notes synced across every device.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#1d6f5f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
